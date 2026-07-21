@@ -1,0 +1,28 @@
+{
+  "repository": {"nameWithOwner": "acme/widgets", "url": "https://github.com/acme/widgets"},
+  "pull_requests": [
+    {
+      "number": 12,
+      "title": "Document the release flag",
+      "url": "https://github.com/acme/widgets/pull/12",
+      "author": "dev-one",
+      "updated_at": "2026-07-20T14:00:00Z",
+      "base_ref": "main",
+      "head_ref": "docs/release-flag",
+      "start_head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "end_head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "datasets": {
+        "metadata": "complete",
+        "files": "complete",
+        "checks": "complete",
+        "reviews": "complete",
+        "source": "complete"
+      },
+      "files": [{"path": "docs/release.md", "additions": 8, "deletions": 1, "patch": "+Explain the flag"}],
+      "checks": [{"name": "docs", "state": "SUCCESS", "url": "https://github.com/acme/widgets/actions/runs/1"}],
+      "reviews": [],
+      "summary": "Adds one documented release flag.",
+      "behavioral_changes": []
+    }
+  ]
+}
