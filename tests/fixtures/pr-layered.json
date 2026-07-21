@@ -1,0 +1,61 @@
+{
+  "repository": {"nameWithOwner": "acme/widgets", "url": "https://github.com/acme/widgets"},
+  "pull_requests": [
+    {
+      "number": 44,
+      "title": "Handle <img src=x onerror=alert(1)> retries",
+      "url": "https://github.com/acme/widgets/pull/44",
+      "author": "dev-two",
+      "updated_at": "2026-07-18T09:00:00Z",
+      "base_ref": "main",
+      "head_ref": "retry-policy",
+      "start_head_sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "end_head_sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "datasets": {
+        "metadata": "complete",
+        "files": "complete",
+        "checks": "partial",
+        "reviews": "unsupported",
+        "source": "complete"
+      },
+      "files": [
+        {"path": "src/retry.py", "additions": 34, "deletions": 9, "patch": "+retry only safe requests"},
+        {"path": "tests/test_retry.py", "additions": 41, "deletions": 0, "patch": "+test bounded retry"}
+      ],
+      "checks": [{"name": "unit", "state": "FAILURE", "url": "https://github.com/acme/widgets/actions/runs/2"}],
+      "reviews": [],
+      "summary": "Changes retry behavior for failed requests.",
+      "behavioral_changes": [
+        {
+          "claim": "Retries are bounded to three attempts.",
+          "impact": "Failed requests stop sooner.",
+          "proof_state": "partial",
+          "anchors": [{"path": "src/retry.py", "line": 18, "url": "https://github.com/acme/widgets/blob/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/src/retry.py#L18"}]
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "title": "Move retry metrics",
+      "url": "https://github.com/acme/widgets/pull/45",
+      "author": "dev-three",
+      "updated_at": "2026-07-19T10:00:00Z",
+      "base_ref": "main",
+      "head_ref": "metrics",
+      "start_head_sha": "cccccccccccccccccccccccccccccccccccccccc",
+      "end_head_sha": "dddddddddddddddddddddddddddddddddddddddd",
+      "datasets": {
+        "metadata": "complete",
+        "files": "complete",
+        "checks": "complete",
+        "reviews": "complete",
+        "source": "stale"
+      },
+      "files": [{"path": "src/metrics.py", "additions": 12, "deletions": 11, "patch": "+new counter"}],
+      "checks": [{"name": "unit", "state": "SUCCESS", "url": "https://github.com/acme/widgets/actions/runs/3"}],
+      "reviews": [],
+      "summary": "Moves retry metrics.",
+      "behavioral_changes": []
+    }
+  ]
+}
