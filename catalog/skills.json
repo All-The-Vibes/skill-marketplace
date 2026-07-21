@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "skills": [
+    {
+      "id": "interactive-workflow-workbench",
+      "path": "skills/interactive-workflow-workbench",
+      "license": "Apache-2.0",
+      "sha256": "3d3eae2507b3f00545f9711327b0cd4b93aaf3798fe51116e89fcbdf774f2115"
+    }
+  ]
+}
