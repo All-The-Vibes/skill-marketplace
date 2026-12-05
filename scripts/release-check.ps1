@@ -10,8 +10,8 @@ Push-Location $repoRoot
 try {
     $previousNoBytecode = $env:PYTHONDONTWRITEBYTECODE
     $env:PYTHONDONTWRITEBYTECODE = '1'
-    python -m unittest tests.test_pr_review_workbench -v
-    if ($LASTEXITCODE -ne 0) { throw 'PR workbench tests failed.' }
+    python -m unittest tests.test_interactive_workflow_workbench tests.test_pr_review_workbench -v
+    if ($LASTEXITCODE -ne 0) { throw 'Workbench tests failed.' }
 
     python -c "from pathlib import Path; compile(Path('skills/pr-review-workbench/scripts/pr_review_workbench.py').read_text(encoding='utf-8'), 'pr_review_workbench.py', 'exec')"
     if ($LASTEXITCODE -ne 0) { throw 'Python compilation failed.' }
